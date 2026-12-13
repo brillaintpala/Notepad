@@ -49,3 +49,12 @@ The public subset has no production credentials, vendor binaries, recognition
 assets, or bundled SDK Java. It is not expected to compile until the documented
 [dependency recovery](docs/DEPENDENCIES.md) and source/resource repairs are complete.
 The local forensic staging copy contains more evidence but is not a release either.
+
+## Editable web version
+
+A parallel HTML/CSS/JavaScript implementation is available in [`web/`](web/README.md).
+Run `cd web && npm ci && npm start` for the tablet/phone notes UI. It includes local
+editing, search, pinning, trash/restore, sketches and backup import/export. This is
+a documented approximation based on recovered layouts, not a verified 1:1 replica.
+See [web mapping and limits](docs/WEB-RECONSTRUCTION.md) and the web README for the
+future Android-wrapper path. The recovered Android module remains unchanged.

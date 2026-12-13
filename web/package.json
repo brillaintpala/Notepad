@@ -1,0 +1,15 @@
+{
+  "name": "notes-web-reconstruction",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node server.mjs",
+    "test": "node --test model.test.mjs",
+    "build": "node build.mjs",
+    "test:e2e": "playwright test"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.66.0"
+  }
+}

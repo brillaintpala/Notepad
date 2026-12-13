@@ -16,3 +16,10 @@ local.properties
 .idea/
 *.iml
 __pycache__/
+
+# Web development dependencies and generated output
+node_modules/
+**/dist/
+**/test-results/
+**/playwright-report/
+/web/android/
