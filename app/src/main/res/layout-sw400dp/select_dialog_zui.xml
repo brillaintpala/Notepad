@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<view xmlns:android="http://schemas.android.com/apk/res/android"
+    android:gravity="center"
+    android:id="@android:id/queryRewriteFromText"
+    android:paddingBottom="30dp"
+    android:scrollbars="vertical"
+    android:fadingEdge="none"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:cacheColorHint="@null"
+    android:divider="@drawable/dialog_list_divider_zui"
+    android:textAlignment="center"
+    class="com.android.internal.app.AlertController$RecycleListView"/>

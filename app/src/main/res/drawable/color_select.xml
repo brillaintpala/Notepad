@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:drawable="@drawable/color_normal">
+        <shape
+            android:shape="oval"
+            android:useLevel="true"/>
+    </item>
+    <item
+        android:top="@dimen/dp_6"
+        android:bottom="@dimen/dp_6"
+        android:start="@dimen/dp_6"
+        android:end="@dimen/dp_6">
+        <shape
+            android:shape="oval"
+            android:useLevel="true">
+            <solid android:color="@color/center_color"/>
+        </shape>
+    </item>
+    <item
+        android:id="@+id/center_color"
+        android:drawable="@drawable/color_center"
+        android:top="@dimen/dp_7_5"
+        android:bottom="@dimen/dp_7_5"
+        android:start="@dimen/dp_7_5"
+        android:end="@dimen/dp_7_5">
+        <shape
+            android:shape="oval"
+            android:useLevel="true"/>
+    </item>
+</layer-list>

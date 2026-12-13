@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:height="28dp"
+    android:width="28dp"
+    android:viewportWidth="84"
+    android:viewportHeight="84">
+    <path
+        android:fillColor="@color/tool_icon_pressed"
+        android:pathData="M70,22c1.1,0 2,0.9 2,2c0,1.1 -0.8,1.9 -1.9,2L70,26h-5v35c0,5.4 -4.2,9.8 -9.5,10l-0.3,0H28.8c-5.3,0 -9.7,-4.3 -9.8,-9.7l0,-0.3V26h-5c-1.1,0 -2,-0.9 -2,-2c0,-1.1 0.8,-1.9 1.9,-2l0.1,0H70zM61,26H23v35c0,3.2 2.5,5.9 5.6,6l0.2,0h26.4c3.1,0 5.7,-2.6 5.8,-5.8l0,-0.2V26zM36,33c1.1,0 1.9,0.8 2,1.9l0,0.1v23c0,1.1 -0.9,2 -2,2c-1.1,0 -1.9,-0.8 -2,-1.9l0,-0.1V35C34,33.9 34.9,33 36,33zM48,33c1.1,0 1.9,0.8 2,1.9l0,0.1v23c0,1.1 -0.9,2 -2,2c-1.1,0 -1.9,-0.8 -2,-1.9l0,-0.1V35C46,33.9 46.9,33 48,33zM49,14c1.1,0 2,0.9 2,2c0,1.1 -0.8,1.9 -1.9,2L49,18H35c-1.1,0 -2,-0.9 -2,-2c0,-1.1 0.8,-1.9 1.9,-2l0.1,0H49z"/>
+</vector>

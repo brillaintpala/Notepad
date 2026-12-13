@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:roundProgress="http://schemas.android.com/apk/res-auto"
+    android:background="@color/add_voice_popup_bg"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <com.zui.notes.main.ui.edit.voice.RoundProgressBar
+        android:id="@+id/popImgBtn"
+        android:layout_width="@dimen/add_voice_round_progress_bar_width"
+        android:layout_height="@dimen/add_voice_round_progress_bar_width"
+        android:layout_marginBottom="@dimen/main_add_note_btn_bottom_margin"
+        roundProgress:layout_constraintBottom_toBottomOf="parent"
+        roundProgress:layout_constraintLeft_toLeftOf="parent"
+        roundProgress:layout_constraintRight_toRightOf="parent"
+        roundProgress:max="60"
+        roundProgress:roundWidth="3dp"/>
+    <ImageView
+        android:id="@+id/popImgClose"
+        android:layout_width="@dimen/add_voice_close_width"
+        android:layout_height="@dimen/add_voice_close_width"
+        android:layout_marginBottom="@dimen/add_voice_close_bottom_margin"
+        android:src="@drawable/cancel_voice_normal"
+        roundProgress:layout_constraintBottom_toTopOf="@+id/popImgBtn"
+        roundProgress:layout_constraintLeft_toLeftOf="parent"
+        roundProgress:layout_constraintRight_toRightOf="parent"/>
+    <TextView
+        android:textSize="@dimen/add_voice_info_text_size"
+        android:textColor="@color/com_lenovo_lsf_white"
+        android:id="@+id/popTvInfo"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="@dimen/add_voice_wave_view_margin_bottom"
+        android:text="@string/voice_popup_tip"
+        roundProgress:layout_constraintBottom_toTopOf="@+id/popImgClose"
+        roundProgress:layout_constraintLeft_toLeftOf="parent"
+        roundProgress:layout_constraintRight_toRightOf="parent"/>
+    <com.zui.notes.main.ui.edit.voice.line.AnimBar
+        android:id="@+id/popVoiceLineView"
+        android:layout_width="@dimen/add_voice_wave_view_width"
+        android:layout_height="@dimen/add_voice_wave_view_height"
+        android:layout_marginBottom="@dimen/add_voice_wave_view_margin_bottom"
+        roundProgress:layout_constraintBottom_toTopOf="@+id/popTvInfo"
+        roundProgress:layout_constraintLeft_toLeftOf="parent"
+        roundProgress:layout_constraintRight_toRightOf="parent"/>
+</androidx.constraintlayout.widget.ConstraintLayout>

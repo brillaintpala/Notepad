@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="item_select_bg">#1e1e21</color>
+    <color name="item_selected_bg">#ff333333</color>
+    <color name="item_selected_bg_stroke">#ff333333</color>
+    <color name="tv_bottom_delete_bg">#0b0c13</color>
+    <color name="tv_bottom_delete_bg_click">#2e2f35</color>
+</resources>

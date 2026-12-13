@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <array name="data_span_items">
+        <item>在日历中新建日程</item>
+        <item>复制</item>
+    </array>
+    <array name="datePickerXMonth">
+        <item>1</item>
+        <item>2</item>
+        <item>3</item>
+        <item>4</item>
+        <item>5</item>
+        <item>6</item>
+        <item>7</item>
+        <item>8</item>
+        <item>9</item>
+        <item>10</item>
+        <item>11</item>
+        <item>12</item>
+    </array>
+    <array name="datePickerXWeek">
+        <item>周日</item>
+        <item>周一</item>
+        <item>周二</item>
+        <item>周三</item>
+        <item>周四</item>
+        <item>周五</item>
+        <item>周六</item>
+    </array>
+    <array name="email_span_items">
+        <item>发送邮件</item>
+        <item>添加至联系人</item>
+        <item>复制</item>
+    </array>
+    <array name="emails">
+        <item>@sina.com</item>
+        <item>@163.com</item>
+        <item>@qq.com</item>
+        <item>@126.com</item>
+        <item>@sohu.com</item>
+        <item>@189.cn</item>
+        <item>@139.con</item>
+    </array>
+    <array name="phone_span_items">
+        <item>拨打电话</item>
+        <item>添加至联系人</item>
+        <item>发送短信</item>
+        <item>复制</item>
+    </array>
+    <array name="phone_span_items_no_phone">
+        <item>添加至联系人</item>
+        <item>复制</item>
+    </array>
+    <array name="url_span_items">
+        <item>打开</item>
+        <item>复制</item>
+    </array>
+</resources>

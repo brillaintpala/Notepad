@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:state_pressed="true"
+        android:color="@color/dialog_button_background_pressed_zui"/>
+    <item
+        android:state_focused="true"
+        android:state_pressed="false"
+        android:color="@color/dialog_button_background_focus_not_pressed_zui"/>
+    <item android:color="@color/dialog_button_background_normal_zui"/>
+</selector>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<appwidget-provider xmlns:android="http://schemas.android.com/apk/res/android"
+    android:updatePeriodMillis="86400000"
+    android:initialLayout="@layout/notes_first_widget"
+    android:initialKeyguardLayout="@layout/notes_first_widget"
+    android:widgetCategory="home_screen"
+    android:previewLayout="@layout/notes_first_widget_preview"
+    android:targetCellWidth="@integer/widget_notes_first_width"
+    android:targetCellHeight="@integer/widget_notes_first_height"/>

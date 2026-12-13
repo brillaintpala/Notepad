@@ -1,0 +1,39 @@
+{
+  "status": "Owner-authorized partial recovery; not build verified",
+  "included_namespace": "com.zui.notes",
+  "omitted_generated_classes": [
+    "R.java",
+    "BuildConfig.java",
+    "common/R.java",
+    "common/BuildConfig.java",
+    "levoice/R.java",
+    "levoice/BuildConfig.java",
+    "settings/R.java",
+    "settings/BuildConfig.java",
+    "main/R.java",
+    "main/BuildConfig.java",
+    "analyze/R.java",
+    "analyze/BuildConfig.java",
+    "utils/R.java",
+    "utils/BuildConfig.java",
+    "data/R.java",
+    "data/BuildConfig.java",
+    "share/R.java",
+    "share/BuildConfig.java",
+    "sync/R.java",
+    "sync/BuildConfig.java"
+  ],
+  "credential_redaction_files": [
+    "app/src/main/java/com/zui/notes/main/common/global/Constants.java",
+    "app/src/main/java/com/zui/notes/sync/cloud/DataSyncImpl.java",
+    "app/src/main/java/com/zui/notes/sync/utils/Constants.java"
+  ],
+  "excluded": [
+    "bundled SDK Java outside com.zui.notes",
+    "native libraries",
+    "recognition models",
+    "assets",
+    "signatures",
+    "smali"
+  ]
+}

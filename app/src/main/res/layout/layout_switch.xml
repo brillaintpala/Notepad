@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:gravity="center_vertical"
+    android:id="@+id/layout_switch"
+    android:background="@drawable/popup_background"
+    android:layout_width="@dimen/dp_249_5"
+    android:layout_height="@dimen/dp_64">
+    <zui.widget.TextView
+        android:textSize="@dimen/text_size_18"
+        android:textColor="@color/voice_view_text"
+        android:id="@+id/switch_title"
+        android:layout_width="@dimen/dp_120"
+        android:layout_height="wrap_content"
+        android:text="@string/finger_painting"
+        android:layout_centerVertical="true"
+        android:layout_marginStart="@dimen/dp_30"/>
+    <zui.widget.Switch
+        android:id="@+id/switchWidget"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_centerVertical="true"
+        android:layout_marginEnd="@dimen/dp_30"
+        android:layout_alignParentEnd="true"/>
+</RelativeLayout>

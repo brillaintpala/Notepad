@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:textSize="18sp"
+    android:textColor="@color/option_item_text_color_zui"
+    android:ellipsize="marquee"
+    android:gravity="center"
+    android:id="@android:id/text1"
+    android:paddingTop="?attr/dialogButtonbarVerticalPadding"
+    android:paddingBottom="?attr/dialogButtonbarVerticalPadding"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:maxLines="3"
+    android:paddingStart="40dp"
+    android:paddingEnd="40dp"/>

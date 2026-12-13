@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="notes_horizontal_margin">15dp</dimen>
+    <dimen name="notes_horizontal_margin_end">15dp</dimen>
+    <dimen name="preview_fragment_actionbar_padding">0dp</dimen>
+    <dimen name="preview_fragment_share_padding">0dp</dimen>
+</resources>

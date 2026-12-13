@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="edit_activity_tv_title_text_size">12dp</dimen>
+    <dimen name="edit_activity_tv_title_text_size_time">10dp</dimen>
+    <dimen name="item_left_margin_horizontal">12dp</dimen>
+    <dimen name="mtrl_alert_dialog_background_inset_bottom">24dp</dimen>
+    <dimen name="mtrl_alert_dialog_background_inset_top">24dp</dimen>
+    <dimen name="notes_horizontal_margin">40dp</dimen>
+    <dimen name="notes_horizontal_margin_end">40dp</dimen>
+    <dimen name="notes_horizontal_margin_scroll_view">15dp</dimen>
+    <dimen name="preview_fragment_actionbar_padding">1dp</dimen>
+    <dimen name="preview_fragment_share_padding">2dp</dimen>
+    <dimen name="search_margin_start">12dp</dimen>
+    <dimen name="setting_item_margin">1dp</dimen>
+    <dimen name="tv_title_text_size">18dp</dimen>
+</resources>

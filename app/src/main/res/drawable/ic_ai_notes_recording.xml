@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt"
+    android:height="168dp"
+    android:width="168dp"
+    android:viewportWidth="168"
+    android:viewportHeight="168">
+    <path
+        android:fillColor="@drawable/_ic_ai_notes_recording__0_res_0x7f08000c"
+        android:pathData="M84,84m-84,0a84,84 0,1 1,168 0a84,84 0,1 1,-168 0"
+        android:fillType="evenOdd"/>
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M84,55L84,55c16,0 29,13 29,29l0,0c0,16 -13,29 -29,29l0,0c-16,0 -29,-13 -29,-29l0,0C55,68 68,55 84,55z"
+        android:strokeColor="#ffffff"
+        android:strokeWidth="5.6"/>
+</vector>

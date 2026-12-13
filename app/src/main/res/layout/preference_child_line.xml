@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<View xmlns:android="http://schemas.android.com/apk/res/android"
+    android:background="@color/setting_list_item_line"
+    android:layout_width="match_parent"
+    android:layout_height="0.5dp"
+    android:layout_marginStart="@dimen/setting_list_item_line_margin"
+    android:layout_marginEnd="@dimen/setting_list_item_line_margin"
+    android:layout_marginHorizontal="@dimen/setting_list_item_line_margin"/>

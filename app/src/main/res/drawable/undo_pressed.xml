@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:height="32dp"
+    android:width="32dp"
+    android:viewportWidth="96"
+    android:viewportHeight="96">
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M49.5,24.8804C49.5,30.2669 49.5,33.8715 49.5,36.5647M49.5,58.5525C49.5,61.0764 49.5,65.4237 49.5,71.1196C49.5,72.7765 48.1569,74.1196 46.5,74.1196C45.8076,74.1196 45.1364,73.8801 44.6005,73.4417L16.3385,50.322C15.0561,49.2729 14.8669,47.3829 15.916,46.1005C16.0424,45.9459 16.184,45.8044 16.3385,45.678L44.6005,22.5583C45.8829,21.5093 47.7729,21.6984 48.822,22.9808C49.2605,23.5168 49.5,24.1879 49.5,24.8804M49.5,36.5647C65.7953,37.0354 79.2169,48.9718 81.979,64.5883C82.0215,64.7961 82.0559,65.0201 82.0559,65.2522C82.0559,66.5214 81.027,67.5503 79.7578,67.5503C79.3027,67.5503 78.8784,67.418 78.5214,67.1897C70.1413,61.8212 60.188,58.6486 49.5,58.5525"
+        android:strokeColor="@color/tool_icon_pressed"
+        android:strokeWidth="4"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:fillAlpha="0.2"
+        android:fillType="evenOdd"/>
+</vector>

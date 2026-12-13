@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android" android:shape="rectangle">
+    <corners android:radius="@dimen/edit_text_background_corner_radius_zui"/>
+    <solid android:color="@color/edit_text_background_zui"/>
+    <stroke
+        android:width="2px"
+        android:color="@color/edit_text_error_border_zui"/>
+</shape>

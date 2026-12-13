@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape>
+            <corners
+                android:topLeftRadius="@dimen/dp_3"
+                android:topRightRadius="@dimen/dp_3"
+                android:bottomLeftRadius="@dimen/dp_3"
+                android:bottomRightRadius="@dimen/dp_3"/>
+            <padding
+                android:left="@dimen/dp_2"
+                android:top="@dimen/dp_2"
+                android:right="@dimen/dp_2"
+                android:bottom="@dimen/dp_2"/>
+            <solid android:color="#000000"/>
+        </shape>
+    </item>
+    <item android:id="@+id/adapter_color">
+        <shape>
+            <corners android:radius="@dimen/dp_3"/>
+            <solid android:color="@color/pen_color_black_four"/>
+        </shape>
+    </item>
+</layer-list>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="cvaa_back">Enavos</string>
+    <string name="setting_features">Agiuntar</string>
+    <string name="setting_title">Parameters</string>
+    <string name="setting_turn_off">Serrar</string>
+    <string name="setting_turn_on">Avrir</string>
+</resources>

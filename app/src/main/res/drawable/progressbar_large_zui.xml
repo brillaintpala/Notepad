@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/user_face_drawable"
+        android:drawable="@drawable/progressbar_bg_zui"
+        android:left="0dp"
+        android:top="0dp"
+        android:right="0dp"
+        android:bottom="0dp"/>
+    <item>
+        <rotate
+            android:drawable="@drawable/progressbar_rotate_zui"
+            android:fromDegrees="0"
+            android:toDegrees="1080"
+            android:pivotX="50%"
+            android:pivotY="50%"/>
+    </item>
+</layer-list>

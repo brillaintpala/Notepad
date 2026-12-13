@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:height="64dp"
+    android:width="64dp"
+    android:viewportWidth="64"
+    android:viewportHeight="64">
+    <path
+        android:pathData="M0,0h64v64h-64z"
+        android:strokeColor="#00000000"
+        android:strokeWidth="1"
+        android:fillType="evenOdd"/>
+    <path
+        android:fillColor="@color/tool_icon_pressed"
+        android:pathData="M35.044,32.25C34.268,33.027 34.268,34.285 35.044,35.061C35.821,35.837 37.079,35.837 37.855,35.061L44.608,28.312C44.773,28.186 44.919,28.034 45.038,27.863L44.881,28.035C45.598,27.318 45.653,26.191 45.047,25.411L44.881,25.224L37.855,18.198C37.079,17.421 35.821,17.421 35.044,18.198C34.328,18.914 34.273,20.041 34.879,20.821L35.044,21.008L38.78,24.74L27.507,24.742C22.019,24.742 17.57,29.191 17.57,34.679C17.57,40.167 22.019,44.615 27.507,44.615L39.501,44.583C40.599,44.583 41.489,43.693 41.489,42.595C41.489,41.498 40.599,40.608 39.501,40.608L27.507,40.641C24.214,40.641 21.544,37.971 21.544,34.679C21.544,31.386 24.214,28.717 27.507,28.717L38.579,28.715L35.044,32.25Z"
+        android:strokeColor="#00000000"
+        android:strokeWidth="1"
+        android:fillType="nonZero"/>
+</vector>

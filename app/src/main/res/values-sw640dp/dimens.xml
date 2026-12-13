@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="add_voice_close_width">59dp</dimen>
+    <dimen name="add_voice_round_progress_bar_width">69dp</dimen>
+    <dimen name="btn_add_slide">59dp</dimen>
+    <dimen name="empty_icon_height">122dp</dimen>
+    <dimen name="empty_icon_width">150dp</dimen>
+    <dimen name="no_results_margin_top">224dp</dimen>
+    <dimen name="occupy_bg_height">90dp</dimen>
+    <dimen name="occupy_bg_width">360dp</dimen>
+    <dimen name="occupy_content_text_margin_bottom">23dp</dimen>
+    <dimen name="occupy_icon_width">60dp</dimen>
+    <dimen name="occupy_text_margin_start">68dp</dimen>
+    <dimen name="occupy_title_text_margin_top">40dp</dimen>
+    <dimen name="round_progress_center_circle">28dp</dimen>
+</resources>

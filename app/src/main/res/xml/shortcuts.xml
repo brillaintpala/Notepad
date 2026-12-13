@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut
+        android:icon="@drawable/shortcuts_new_note"
+        android:enabled="true"
+        android:shortcutId="new_note"
+        android:shortcutShortLabel="@string/new_note"
+        android:shortcutLongLabel="@string/new_note"
+        android:shortcutDisabledMessage="@string/new_note">
+        <categories android:name="android.shortcut.conversation"/>
+        <intent
+            android:targetPackage="com.zui.notes"
+            android:action="android.intent.action.VIEW"
+            android:targetClass="com.zui.notes.main.home.MainActivity"
+            android:identifier="shortcutsEditActivity">
+            <extra
+                android:name="create_new_notes"
+                android:value="createNewNotes"/>
+        </intent>
+    </shortcut>
+    <shortcut
+        android:icon="@drawable/shortcuts_new_voice_note"
+        android:enabled="true"
+        android:shortcutId="new_voice_note"
+        android:shortcutShortLabel="@string/voice_title"
+        android:shortcutLongLabel="@string/voice_title"
+        android:shortcutDisabledMessage="@string/voice_title">
+        <categories android:name="android.shortcut.conversation"/>
+        <intent
+            android:targetPackage="com.zui.notes"
+            android:action="android.intent.action.VIEW"
+            android:targetClass="com.zui.notes.main.home.MainActivity"
+            android:identifier="shortcutsAddVoiceEditActivity">
+            <extra
+                android:name="voice_notes"
+                android:value="voiceNotes"/>
+        </intent>
+    </shortcut>
+</shortcuts>

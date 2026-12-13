@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/memo_list"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <FrameLayout
+        android:orientation="vertical"
+        android:id="@+id/root"
+        android:clipChildren="false"
+        android:clipToPadding="false"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+        <com.ink.data.MemoView
+            android:gravity="left"
+            android:layout_gravity="left"
+            android:id="@+id/memo_view"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+        <com.lenovo.api.stylusdraw.view.DoodleDragScaleView
+            android:id="@+id/stylus_view"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"/>
+    </FrameLayout>
+</androidx.core.widget.NestedScrollView>
