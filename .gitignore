@@ -1,0 +1,18 @@
+# Restricted inputs and local recovery workspaces
+/google_drive/
+/.local/
+/recovered-project/
+*.apk
+*.aab
+*.apks
+*.dex
+*.jks
+*.keystore
+.env
+.env.*
+local.properties
+.gradle/
+**/build/
+.idea/
+*.iml
+__pycache__/

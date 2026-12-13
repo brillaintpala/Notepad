@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.zui.notes.main.widget.recycleview.SwipeMenuLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:swipe="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    swipe:checkContainerViewId="@+id/swipe_checkbox_conainer"
+    swipe:checkViewId="@+id/swipe_checkbox"
+    swipe:contentViewId="@+id/swipe_content_container"
+    swipe:leftViewId="@+id/swipe_left"
+    swipe:rightViewId="@+id/swipe_right">
+    <com.zui.notes.main.widget.recycleview.SwipeMenuView
+        android:id="@+id/swipe_left"
+        android:visibility="gone"
+        android:layout_width="wrap_content"
+        android:layout_height="match_parent"/>
+    <LinearLayout
+        android:orientation="horizontal"
+        android:id="@+id/swipe_content_container"
+        android:background="@drawable/main_item_click"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+        <LinearLayout
+            android:orientation="horizontal"
+            android:id="@+id/swipe_checkbox_conainer"
+            android:layout_width="40dp"
+            android:layout_height="@dimen/item_height"
+            android:layout_marginLeft="-40dp">
+            <CheckBox
+                android:layout_gravity="center_vertical"
+                android:id="@+id/swipe_checkbox"
+                android:focusable="false"
+                android:focusableInTouchMode="false"
+                android:clickable="false"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:checked="false"
+                android:layout_marginStart="@dimen/checkbox_margin_left"/>
+        </LinearLayout>
+        <FrameLayout
+            android:id="@+id/swipe_content"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+    </LinearLayout>
+    <com.zui.notes.main.widget.recycleview.SwipeMenuView
+        android:id="@+id/swipe_right"
+        android:layout_width="wrap_content"
+        android:layout_height="match_parent"/>
+</com.zui.notes.main.widget.recycleview.SwipeMenuLayout>

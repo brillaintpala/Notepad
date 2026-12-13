@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:background="@drawable/voice_rl_bg"
+    android:layout_width="match_parent"
+    android:layout_height="@dimen/record_voice_height">
+    <TextView
+        android:textSize="@dimen/record_voice_length_text_size"
+        android:textColor="@color/add_voice_text"
+        android:layout_gravity="bottom|center_horizontal"
+        android:id="@+id/tv_length"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/dp_45"
+        android:text="00:00"
+        android:layout_centerHorizontal="true"/>
+    <com.zui.notes.main.ui.edit.voice.line.AnimBar
+        android:id="@+id/voiceLine"
+        android:layout_width="@dimen/add_voice_wave_view_width"
+        android:layout_height="@dimen/add_voice_wave_view_height"
+        android:layout_marginTop="@dimen/dp_40"
+        android:layout_below="@+id/tv_length"
+        android:layout_centerHorizontal="true"/>
+    <ImageView
+        android:layout_gravity="center"
+        android:id="@+id/iv_complete"
+        android:clickable="true"
+        android:layout_width="@dimen/record_voice_stop_btn_width"
+        android:layout_height="@dimen/record_voice_stop_btn_width"
+        android:layout_marginBottom="@dimen/dp_40"
+        android:src="@drawable/stop_voice"
+        android:layout_alignParentBottom="true"
+        android:layout_centerHorizontal="true"
+        android:contentDescription="@string/cvaa_voice_stop"/>
+</RelativeLayout>

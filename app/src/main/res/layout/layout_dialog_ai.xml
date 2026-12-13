@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content">
+    <TextView
+        android:textSize="18dp"
+        android:textColor="@color/guide_pages_title"
+        android:gravity="center"
+        android:layout_gravity="center"
+        android:id="@+id/dialog_title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/dp_30"
+        android:text="@string/ai_smart_record"/>
+    <TextView
+        android:textSize="13dp"
+        android:textColor="@color/guide_pages_content"
+        android:gravity="center_vertical"
+        android:layout_gravity="center"
+        android:id="@+id/dialog_title2"
+        android:scrollbars="vertical"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/dp_17"
+        android:text="@string/ai_smart_record_summary"
+        android:maxLines="3"
+        android:layout_marginStart="@dimen/dp_20"
+        android:layout_marginEnd="@dimen/dp_20"/>
+    <ImageView
+        android:layout_gravity="center"
+        android:id="@+id/img_ai"
+        android:background="@drawable/guide_float_ai"
+        android:layout_width="@dimen/dp_292"
+        android:layout_height="@dimen/dp_242"/>
+</LinearLayout>

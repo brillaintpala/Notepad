@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<animated-selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:state_enabled="false"
+        android:state_checked="false"
+        android:id="@+id/off"
+        android:drawable="@drawable/ic_btn_switch_thumb_disable_off_zui"/>
+    <item
+        android:state_enabled="false"
+        android:state_checked="true"
+        android:id="@+id/on"
+        android:drawable="@drawable/ic_btn_switch_thumb_disable_on_zui"/>
+    <item
+        android:state_checked="true"
+        android:id="@+id/on"
+        android:drawable="@drawable/ic_btn_switch_to_on_mtrl_zui_0"/>
+    <item
+        android:id="@+id/off"
+        android:drawable="@drawable/ic_btn_switch_to_on_mtrl_zui_0"/>
+</animated-selector>

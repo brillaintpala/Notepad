@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt"
+    android:height="86dp"
+    android:width="156dp"
+    android:viewportWidth="156"
+    android:viewportHeight="86">
+    <group
+        android:scaleX="-1"
+        android:scaleY="-1"
+        android:rotation="90"
+        android:translateX="28"
+        android:translateY="86">
+        <group
+            android:scaleY="-1"
+            android:translateX="24"
+            android:translateY="127.9459">
+            <group
+                android:scaleX="-1"
+                android:rotation="0"
+                android:translateX="38">
+                <path
+                    android:pathData="M0 0L38 0L38 58C38 60.209139 36.209139 62 34 62L4 62C1.790861 62 0.0000000000000002705415 60.209139 0 58L0 0L0 0Z"
+                    android:strokeColor="#12000000"
+                    android:strokeWidth="2"
+                    android:strokeMiterLimit="5"/>
+                <group>
+                    <clip-path android:pathData="M38 0L38 58C38 60.209139 36.209139 62 34 62L4 62C1.790861 62 0.0000000000000002705415 60.209139 0 58L0 0L38 0Z"/>
+                    <path
+                        android:fillColor="@drawable/_pen1_deselected_right__0_res_0x7f08001f"
+                        android:pathData="M0.0000000000001136868 0L38 0 38 62 0.0000000000001136868 62 0.0000000000001136868 0Z"/>
+                    <path
+                        android:fillColor="@drawable/_pen1_deselected_right__1_res_0x7f080020"
+                        android:pathData="M0.0000000000001136868 0L38 0 38 62 0.0000000000001136868 62 0.0000000000001136868 0Z"/>
+                </group>
+            </group>
+            <group
+                android:translateX="15.0786"
+                android:translateY="86.946">
+                <path
+                    android:pathData="M0 0L7.92581051 0L6.24352716 8.39305716C6.05622643 9.32751674 5.23557676 10 4.28253097 10L3.57373299 10C2.61467874 10 1.79062616 9.31921003 1.60966034 8.37738391L0 0L0 0Z"
+                    android:strokeColor="#12000000"
+                    android:strokeWidth="2"
+                    android:strokeMiterLimit="5"/>
+                <group>
+                    <clip-path android:pathData="M7.92581051 0L6.24352716 8.39305716C6.05622643 9.32751674 5.23557676 10 4.28253097 10L3.57373299 10C2.61467874 10 1.79062616 9.31921003 1.60966034 8.37738391L0 0L7.92581051 0Z"/>
+                    <path
+                        android:fillColor="@drawable/_pen1_deselected_right__2_res_0x7f080021"
+                        android:pathData="M-0.0000000000001136868 0L7.92581051 0 7.92581051 10 -0.0000000000001136868 10 -0.0000000000001136868 0Z"/>
+                </group>
+            </group>
+            <group
+                android:translateX="5"
+                android:translateY="63.9459">
+                <path
+                    android:pathData="M1.38413366 0L26.6008523 0C27.153137 0.0000000000000001205915 27.6008523 0.44771525 27.6008523 1C27.6008523 1.11015669 27.5826514 1.21955646 27.5469849 1.3237793L20.3003994 22.4994105C20.023569 23.308351 19.2631311 23.8518519 18.4081341 23.8518519L9.33585625 23.8518519C8.47333538 23.8518519 7.70797597 23.2988999 7.43706851 22.4800279L0.434739789 1.31408801C0.26127377 0.789752255 0.545709891 0.224072149 1.07004565 0.0506061297C1.17137037 0.0170848684 1.27740796 -0.0000000000000003134617 1.38413366 0Z"
+                    android:strokeColor="#12000000"
+                    android:strokeWidth="2"
+                    android:strokeMiterLimit="5"/>
+                <group>
+                    <clip-path android:pathData="M26.6008523 0C27.153137 0.0000000000000001205915 27.6008523 0.44771525 27.6008523 1C27.6008523 1.11015669 27.5826514 1.21955646 27.5469849 1.3237793L20.3003994 22.4994105C20.023569 23.308351 19.2631311 23.8518519 18.4081341 23.8518519L9.33585625 23.8518519C8.47333538 23.8518519 7.70797597 23.2988999 7.43706851 22.4800279L0.434739789 1.31408801C0.26127377 0.789752255 0.545709891 0.224072149 1.07004565 0.0506061297C1.17137037 0.0170848684 1.27740796 -0.0000000000000003134617 1.38413366 0L26.6008523 0Z"/>
+                    <path
+                        android:fillColor="@drawable/_pen1_deselected_right__3_res_0x7f080022"
+                        android:pathData="M0.383862695 0L27.6008523 0 27.6008523 23.8518519 0.383862695 23.8518519 0.383862695 0Z"/>
+                </group>
+            </group>
+        </group>
+    </group>
+</vector>

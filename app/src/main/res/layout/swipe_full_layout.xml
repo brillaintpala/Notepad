@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+    <com.zui.notes.main.widget.SwipeLayout
+        android:orientation="vertical"
+        android:id="@+id/swipe_layout"
+        android:background="@drawable/item_bg"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="@dimen/item_margin_bottom">
+        <RelativeLayout
+            android:layout_gravity="end"
+            android:id="@+id/item_slide_delete_layout"
+            android:background="@drawable/sel_item_delete_bg"
+            android:layout_width="@dimen/item_slide_layout_width"
+            android:layout_height="match_parent">
+            <ImageView
+                android:id="@+id/item_slide_delete"
+                android:layout_width="@dimen/item_slide_delete_icon_slide"
+                android:layout_height="@dimen/item_slide_delete_icon_slide"
+                android:src="@drawable/slide_delete_bg"
+                android:layout_centerHorizontal="true"
+                android:layout_centerVertical="true"
+                android:contentDescription="@string/delete"
+                android:layout_marginStart="@dimen/item_delete_margin_start"/>
+        </RelativeLayout>
+        <include
+            android:id="@+id/item_layout"
+            layout="@layout/item_full_layout"/>
+    </com.zui.notes.main.widget.SwipeLayout>
+    <View
+        android:id="@+id/recycler_view_safeSpace"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/recyclerviewSafeSpace"/>
+</LinearLayout>

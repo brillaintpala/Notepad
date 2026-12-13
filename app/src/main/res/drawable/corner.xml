@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android" android:shape="rectangle">
+    <size
+        android:height="@dimen/item_picture_height"
+        android:width="@dimen/item_picture_width"/>
+    <solid android:color="@color/graffiti_empty_image_color"/>
+    <corners android:radius="@dimen/item_image_bg_radius"/>
+</shape>

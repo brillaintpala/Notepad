@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt"
+    android:height="56dp"
+    android:width="56dp"
+    android:viewportWidth="168"
+    android:viewportHeight="168">
+    <path
+        android:fillColor="@drawable/_btn_stop_voice_normal__0_res_0x7f080006"
+        android:pathData="M84,84m-84,0a84,84 0,1 1,168 0a84,84 0,1 1,-168 0"
+        android:fillType="evenOdd"/>
+    <path
+        android:fillColor="#ffffff"
+        android:pathData="M93.4,52.2H74.6c-12.4,0 -22.4,10 -22.4,22.4v18.8c0,12.4 10,22.4 22.4,22.4h18.8c12.4,0 22.4,-10 22.4,-22.4V74.6C115.8,62.2 105.8,52.2 93.4,52.2zM74.6,57.8h18.8c9.3,0 16.8,7.5 16.8,16.8v18.8c0,9.3 -7.5,16.8 -16.8,16.8H74.6c-9.3,0 -16.8,-7.5 -16.8,-16.8V74.6C57.8,65.3 65.3,57.8 74.6,57.8z"/>
+</vector>

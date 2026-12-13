@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="add_voice_close_width">74dp</dimen>
+    <dimen name="add_voice_round_progress_bar_width">74dp</dimen>
+    <dimen name="btn_add_slide">74dp</dimen>
+    <dimen name="empty_icon_height">153dp</dimen>
+    <dimen name="empty_icon_width">189dp</dimen>
+    <dimen name="no_results_margin_top">281dp</dimen>
+    <dimen name="round_progress_center_circle">30dp</dimen>
+    <dimen name="tv_bottom_delete_height">69dp</dimen>
+</resources>

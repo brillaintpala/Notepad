@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:height="23dp"
+    android:width="23dp"
+    android:viewportWidth="69"
+    android:viewportHeight="69">
+    <path
+        android:fillColor="#fff"
+        android:pathData="M34.5,34.5m-19.43,0a19.43,19.43 0,1 1,38.86 0a19.43,19.43 0,1 1,-38.86 0"/>
+    <path
+        android:fillColor="@color/system_icon_primary_color_zui"
+        android:pathData="M34.5,34.5m-9.15,0a9.15,9.15 0,1 1,18.3 0a9.15,9.15 0,1 1,-18.3 0"
+        android:strokeAlpha="0.65"
+        android:fillAlpha="0.65"/>
+</vector>

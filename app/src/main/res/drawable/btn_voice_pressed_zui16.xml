@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt"
+    android:height="56dp"
+    android:width="56dp"
+    android:viewportWidth="168"
+    android:viewportHeight="168">
+    <path
+        android:fillColor="@drawable/_btn_voice_pressed_zui16__0_res_0x7f080009"
+        android:pathData="M92,92m-74,0a74,74 0,1 1,148 0a74,74 0,1 1,-148 0"
+        android:fillType="evenOdd"/>
+    <path
+        android:fillColor="#ffffff"
+        android:pathData="M92,61c17.1,0 31,13.9 31,31s-13.9,31 -31,31s-31,-13.9 -31,-31S74.9,61 92,61zM92,67c-13.8,0 -25,11.2 -25,25s11.2,25 25,25s25,-11.2 25,-25S105.8,67 92,67z"/>
+    <path
+        android:fillColor="#ff000000"
+        android:pathData="M92,92m-74,0a74,74 0,1 1,148 0a74,74 0,1 1,-148 0"
+        android:fillAlpha="0.1"
+        android:fillType="evenOdd"/>
+</vector>

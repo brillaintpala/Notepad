@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape>
+            <size
+                android:height="@dimen/dp_32"
+                android:width="@dimen/dp_32"/>
+            <stroke/>
+            <solid android:color="#00000000"/>
+        </shape>
+    </item>
+    <item
+        android:left="@dimen/dp_4_5"
+        android:top="@dimen/dp_4_5"
+        android:right="@dimen/dp_4_5"
+        android:bottom="@dimen/dp_4_5">
+        <shape
+            android:shape="oval"
+            android:useLevel="true">
+            <size
+                android:height="@dimen/dp_23"
+                android:width="@dimen/dp_23"/>
+            <solid android:color="@color/center_color_blue"/>
+            <stroke
+                android:width="@dimen/dp_1"
+                android:color="@color/edge_color_blue"/>
+        </shape>
+    </item>
+    <item
+        android:left="@dimen/dp_7_5"
+        android:top="@dimen/dp_7_5"
+        android:right="@dimen/dp_7_5"
+        android:bottom="@dimen/dp_7_5">
+        <shape
+            android:shape="oval"
+            android:useLevel="true">
+            <size
+                android:height="@dimen/dp_17"
+                android:width="@dimen/dp_17"/>
+            <solid android:color="@color/inside_color_blue"/>
+        </shape>
+    </item>
+</layer-list>

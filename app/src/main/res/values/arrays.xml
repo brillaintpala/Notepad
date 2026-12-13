@@ -1,0 +1,351 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <array name="alphabetic_index_bar_horizontal_values">
+        <item>A</item>
+        <item>•</item>
+        <item>D</item>
+        <item>•</item>
+        <item>G</item>
+        <item>•</item>
+        <item>J</item>
+        <item>•</item>
+        <item>M</item>
+        <item>•</item>
+        <item>P</item>
+        <item>•</item>
+        <item>S</item>
+        <item>•</item>
+        <item>V</item>
+        <item>•</item>
+        <item>Z</item>
+        <item>#</item>
+    </array>
+    <array name="alphabetic_index_bar_values">
+        <item>A</item>
+        <item>B</item>
+        <item>C</item>
+        <item>D</item>
+        <item>E</item>
+        <item>F</item>
+        <item>G</item>
+        <item>H</item>
+        <item>I</item>
+        <item>J</item>
+        <item>K</item>
+        <item>L</item>
+        <item>M</item>
+        <item>N</item>
+        <item>O</item>
+        <item>P</item>
+        <item>Q</item>
+        <item>R</item>
+        <item>S</item>
+        <item>T</item>
+        <item>U</item>
+        <item>V</item>
+        <item>W</item>
+        <item>X</item>
+        <item>Y</item>
+        <item>Z</item>
+        <item>#</item>
+    </array>
+    <array name="cta_items_msg">
+        <item>Record voice notes</item>
+        <item>Connect to internet when sharing or syncing</item>
+        <item>Login or to find password</item>
+    </array>
+    <array name="cta_items_title">
+        <item>Access local record</item>
+        <item>Access mobile network</item>
+        <item>Send text messages</item>
+    </array>
+    <array name="cta_items_title_wifi">
+        <item>Access local record</item>
+        <item>Access mobile network</item>
+    </array>
+    <array name="cvaa_penColor">
+        <item>@string/cvaa_color_cyan_one</item>
+        <item>@string/cvaa_color_blue_one</item>
+        <item>@string/cvaa_color_blue_purple_one</item>
+        <item>@string/cvaa_color_purple_one</item>
+        <item>@string/cvaa_color_pink_one</item>
+        <item>@string/cvaa_color_red_one</item>
+        <item>@string/cvaa_color_orange_one</item>
+        <item>@string/cvaa_color_brown_one</item>
+        <item>@string/cvaa_color_yellow_one</item>
+        <item>@string/cvaa_color_green_one</item>
+        <item>@string/cvaa_color_black_one</item>
+        <item>@string/cvaa_color_cyan_two</item>
+        <item>@string/cvaa_color_blue_two</item>
+        <item>@string/cvaa_color_blue_purple_two</item>
+        <item>@string/cvaa_color_purple_two</item>
+        <item>@string/cvaa_color_pink_two</item>
+        <item>@string/cvaa_color_red_two</item>
+        <item>@string/cvaa_color_orange_two</item>
+        <item>@string/cvaa_color_brown_two</item>
+        <item>@string/cvaa_color_yellow_two</item>
+        <item>@string/cvaa_color_green_two</item>
+        <item>@string/cvaa_color_grey_two</item>
+        <item>@string/cvaa_color_cyan_three</item>
+        <item>@string/cvaa_color_blue_three</item>
+        <item>@string/cvaa_color_blue_purple_three</item>
+        <item>@string/cvaa_color_purple_three</item>
+        <item>@string/cvaa_color_pink_three</item>
+        <item>@string/cvaa_color_red_three</item>
+        <item>@string/cvaa_color_orange_three</item>
+        <item>@string/cvaa_color_brown_three</item>
+        <item>@string/cvaa_color_yellow_three</item>
+        <item>@string/cvaa_color_green_three</item>
+        <item>@string/cvaa_color_grey_three</item>
+        <item>@string/cvaa_color_cyan_four</item>
+        <item>@string/cvaa_color_blue_four</item>
+        <item>@string/cvaa_color_blue_purple_four</item>
+        <item>@string/cvaa_color_purple_four</item>
+        <item>@string/cvaa_color_pink_four</item>
+        <item>@string/cvaa_color_red_four</item>
+        <item>@string/cvaa_color_orange_four</item>
+        <item>@string/cvaa_color_brown_four</item>
+        <item>@string/cvaa_color_yellow_four</item>
+        <item>@string/cvaa_color_green_four</item>
+        <item>@string/cvaa_color_grey_four</item>
+        <item>@string/cvaa_color_cyan_five</item>
+        <item>@string/cvaa_color_blue_five</item>
+        <item>@string/cvaa_color_blue_purple_five</item>
+        <item>@string/cvaa_color_purple_five</item>
+        <item>@string/cvaa_color_pink_five</item>
+        <item>@string/cvaa_color_red_five</item>
+        <item>@string/cvaa_color_orange_five</item>
+        <item>@string/cvaa_color_brown_five</item>
+        <item>@string/cvaa_color_yellow_five</item>
+        <item>@string/cvaa_color_green_five</item>
+        <item>@string/cvaa_color_grey_five</item>
+        <item>@string/cvaa_color_cyan_six</item>
+        <item>@string/cvaa_color_blue_six</item>
+        <item>@string/cvaa_color_blue_purple_six</item>
+        <item>@string/cvaa_color_purple_six</item>
+        <item>@string/cvaa_color_pink_six</item>
+        <item>@string/cvaa_color_red_six</item>
+        <item>@string/cvaa_color_orange_six</item>
+        <item>@string/cvaa_color_brown_six</item>
+        <item>@string/cvaa_color_yellow_six</item>
+        <item>@string/cvaa_color_green_six</item>
+        <item>@string/cvaa_color_grey_six</item>
+        <item>@string/cvaa_color_cyan_seven</item>
+        <item>@string/cvaa_color_blue_seven</item>
+        <item>@string/cvaa_color_blue_purple_seven</item>
+        <item>@string/cvaa_color_purple_seven</item>
+        <item>@string/cvaa_color_pink_seven</item>
+        <item>@string/cvaa_color_red_seven</item>
+        <item>@string/cvaa_color_orange_seven</item>
+        <item>@string/cvaa_color_brown_seven</item>
+        <item>@string/cvaa_color_yellow_seven</item>
+        <item>@string/cvaa_color_green_seven</item>
+        <item>@string/cvaa_color_grey_seven</item>
+        <item>@string/cvaa_color_cyan_eight</item>
+        <item>@string/cvaa_color_blue_eight</item>
+        <item>@string/cvaa_color_blue_purple_eight</item>
+        <item>@string/cvaa_color_purple_eight</item>
+        <item>@string/cvaa_color_pink_eight</item>
+        <item>@string/cvaa_color_red_eight</item>
+        <item>@string/cvaa_color_orange_eight</item>
+        <item>@string/cvaa_color_brown_eight</item>
+        <item>@string/cvaa_color_yellow_eight</item>
+        <item>@string/cvaa_color_green_eight</item>
+        <item>@string/cvaa_color_grey_eight</item>
+    </array>
+    <array name="data_span_items">
+        <item>Create a schedule</item>
+        <item>Copy</item>
+    </array>
+    <array name="datePickerXMonth">
+        <item>January</item>
+        <item>February</item>
+        <item>March</item>
+        <item>April</item>
+        <item>May</item>
+        <item>June</item>
+        <item>July</item>
+        <item>August</item>
+        <item>September</item>
+        <item>October</item>
+        <item>November</item>
+        <item>December</item>
+    </array>
+    <array name="datePickerXWeek">
+        <item>Sun</item>
+        <item>Mon</item>
+        <item>Tue</item>
+        <item>Wed</item>
+        <item>Thu</item>
+        <item>Fri</item>
+        <item>Sat</item>
+    </array>
+    <array name="email_span_items">
+        <item>Send an email</item>
+        <item>Add to Contacts</item>
+        <item>Copy</item>
+    </array>
+    <array name="emails">
+        <item>@gmail.com</item>
+        <item>@hotmail.com</item>
+        <item>@yahoo.com</item>
+        <item>@live.com</item>
+    </array>
+    <array name="penColor">
+        <item>@color/pen_color_light_blue_one</item>
+        <item>@color/pen_color_blue_one</item>
+        <item>@color/pen_color_dark_blue_one</item>
+        <item>@color/pen_color_purple_one</item>
+        <item>@color/pen_color_pink_one</item>
+        <item>@color/pen_color_red_one</item>
+        <item>@color/ppen_color_orange_one</item>
+        <item>@color/pen_color_carrot_one</item>
+        <item>@color/pen_color_yellow_one</item>
+        <item>@color/pen_color_green_one</item>
+        <item>@color/pen_color_black_one</item>
+        <item>@color/pen_color_light_blue_two</item>
+        <item>@color/pen_color_blue_two</item>
+        <item>@color/pen_color_dark_blue_two</item>
+        <item>@color/pen_color_purple_two</item>
+        <item>@color/pen_color_pink_two</item>
+        <item>@color/pen_color_red_two</item>
+        <item>@color/ppen_color_orange_two</item>
+        <item>@color/pen_color_carrot_two</item>
+        <item>@color/pen_color_yellow_two</item>
+        <item>@color/pen_color_green_two</item>
+        <item>@color/pen_color_black_two</item>
+        <item>@color/pen_color_light_blue_three</item>
+        <item>@color/pen_color_blue_three</item>
+        <item>@color/pen_color_dark_blue_three</item>
+        <item>@color/pen_color_purple_three</item>
+        <item>@color/pen_color_pink_three</item>
+        <item>@color/pen_color_red_three</item>
+        <item>@color/ppen_color_orange_three</item>
+        <item>@color/pen_color_carrot_three</item>
+        <item>@color/pen_color_yellow_three</item>
+        <item>@color/pen_color_green_three</item>
+        <item>@color/pen_color_black_three</item>
+        <item>@color/pen_color_light_blue_four</item>
+        <item>@color/pen_color_blue_four</item>
+        <item>@color/pen_color_dark_blue_four</item>
+        <item>@color/pen_color_purple_four</item>
+        <item>@color/pen_color_pink_four</item>
+        <item>@color/pen_color_red_four</item>
+        <item>@color/ppen_color_orange_four</item>
+        <item>@color/pen_color_carrot_four</item>
+        <item>@color/pen_color_yellow_four</item>
+        <item>@color/pen_color_green_four</item>
+        <item>@color/pen_color_black_four</item>
+        <item>@color/pen_color_light_blue_five</item>
+        <item>@color/pen_color_blue_five</item>
+        <item>@color/pen_color_dark_blue_five</item>
+        <item>@color/pen_color_purple_five</item>
+        <item>@color/pen_color_pink_five</item>
+        <item>@color/pen_color_red_five</item>
+        <item>@color/ppen_color_orange_five</item>
+        <item>@color/pen_color_carrot_five</item>
+        <item>@color/pen_color_yellow_five</item>
+        <item>@color/pen_color_green_five</item>
+        <item>@color/pen_color_black_five</item>
+        <item>@color/pen_color_light_blue_six</item>
+        <item>@color/pen_color_blue_six</item>
+        <item>@color/pen_color_dark_blue_six</item>
+        <item>@color/pen_color_purple_six</item>
+        <item>@color/pen_color_pink_six</item>
+        <item>@color/pen_color_red_six</item>
+        <item>@color/ppen_color_orange_six</item>
+        <item>@color/pen_color_carrot_six</item>
+        <item>@color/pen_color_yellow_six</item>
+        <item>@color/pen_color_green_six</item>
+        <item>@color/pen_color_black_six</item>
+        <item>@color/pen_color_light_blue_seven</item>
+        <item>@color/pen_color_blue_seven</item>
+        <item>@color/pen_color_dark_blue_seven</item>
+        <item>@color/pen_color_purple_seven</item>
+        <item>@color/pen_color_pink_seven</item>
+        <item>@color/pen_color_red_seven</item>
+        <item>@color/ppen_color_orange_seven</item>
+        <item>@color/pen_color_carrot_seven</item>
+        <item>@color/pen_color_yellow_seven</item>
+        <item>@color/pen_color_green_seven</item>
+        <item>@color/pen_color_black_seven</item>
+        <item>@color/pen_color_light_blue_eight</item>
+        <item>@color/pen_color_blue_eight</item>
+        <item>@color/pen_color_dark_blue_eight</item>
+        <item>@color/pen_color_purple_eight</item>
+        <item>@color/pen_color_pink_eight</item>
+        <item>@color/pen_color_red_eight</item>
+        <item>@color/ppen_color_orange_eight</item>
+        <item>@color/pen_color_carrot_eight</item>
+        <item>@color/pen_color_yellow_eight</item>
+        <item>@color/pen_color_green_eight</item>
+        <item>@color/pen_color_black_eight</item>
+    </array>
+    <array name="penSoundVolume">
+        <item>8</item>
+        <item>13</item>
+        <item>8</item>
+        <item>8</item>
+        <item>8</item>
+        <item>8</item>
+        <item>13</item>
+        <item>13</item>
+        <item>13</item>
+        <item>13</item>
+        <item>9</item>
+        <item>9</item>
+        <item>9</item>
+        <item>9</item>
+        <item>9</item>
+        <item>13</item>
+    </array>
+    <array name="phone_span_items">
+        <item>Call</item>
+        <item>Add to Contacts</item>
+        <item>Send a message</item>
+        <item>Copy</item>
+    </array>
+    <array name="phone_span_items_no_phone">
+        <item>Add to Contacts</item>
+        <item>Copy</item>
+    </array>
+    <array name="projectName">
+        <item>unknow</item>
+        <item>TB132FU</item>
+        <item>TB570FU</item>
+        <item>Lenovo TB125FU</item>
+        <item>Lenovo TB223FC</item>
+        <item>TB370FU</item>
+        <item>TB350FU</item>
+        <item>TB350XU</item>
+        <item>TB230FC</item>
+        <item>TB230XC</item>
+        <item>TB330FU</item>
+        <item>TB330XU</item>
+        <item>TB330XC</item>
+        <item>TB330FUP</item>
+        <item>TB330XUP</item>
+        <item>TB331FC</item>
+    </array>
+    <array name="rubberSize">
+        <item>2</item>
+        <item>3</item>
+        <item>4</item>
+        <item>5</item>
+    </array>
+    <array name="test">
+    </array>
+    <array name="test_2">
+    </array>
+    <array name="url_span_items">
+        <item>Open</item>
+        <item>Copy</item>
+    </array>
+    <array name="waterPenStroke">
+        <item>1</item>
+        <item>3</item>
+        <item>5</item>
+        <item>7</item>
+        <item>9</item>
+    </array>
+</resources>

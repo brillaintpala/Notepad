@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:state_pressed="true">
+        <inset
+            android:drawable="@drawable/ic_home_back_pressed_zui"
+            android:insetLeft="@dimen/actionbar_padding_start_horizontal_zui"
+            android:insetRight="0dp"
+            android:insetTop="3dp"
+            android:insetBottom="3dp"/>
+    </item>
+    <item>
+        <inset
+            android:drawable="@drawable/ic_home_back_normal_zui"
+            android:insetLeft="@dimen/actionbar_padding_start_horizontal_zui"
+            android:insetRight="0dp"
+            android:insetTop="3dp"
+            android:insetBottom="3dp"/>
+    </item>
+</selector>

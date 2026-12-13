@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android" android:shape="rectangle">
+    <solid android:color="@color/dynamic_u_color_accent1_200"/>
+    <corners
+        android:topLeftRadius="@dimen/widget_shape"
+        android:topRightRadius="@dimen/widget_shape"
+        android:bottomLeftRadius="0dp"
+        android:bottomRightRadius="0dp"/>
+</shape>

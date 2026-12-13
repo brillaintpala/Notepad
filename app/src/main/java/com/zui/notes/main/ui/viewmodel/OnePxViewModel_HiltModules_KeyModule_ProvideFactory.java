@@ -1,0 +1,27 @@
+package com.zui.notes.main.ui.viewmodel;
+
+import dagger.internal.Factory;
+import dagger.internal.Preconditions;
+
+/* JADX INFO: loaded from: classes2.dex */
+public final class OnePxViewModel_HiltModules_KeyModule_ProvideFactory implements Factory<String> {
+    @Override // javax.inject.Provider
+    public String get() {
+        return provide();
+    }
+
+    public static OnePxViewModel_HiltModules_KeyModule_ProvideFactory create() {
+        return InstanceHolder.INSTANCE;
+    }
+
+    public static String provide() {
+        return (String) Preconditions.checkNotNullFromProvides(OnePxViewModel_HiltModules.KeyModule.provide());
+    }
+
+    private static final class InstanceHolder {
+        private static final OnePxViewModel_HiltModules_KeyModule_ProvideFactory INSTANCE = new OnePxViewModel_HiltModules_KeyModule_ProvideFactory();
+
+        private InstanceHolder() {
+        }
+    }
+}

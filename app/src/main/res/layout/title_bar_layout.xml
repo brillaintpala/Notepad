@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/title_bar_layout"
+    android:background="@color/title_bar_background"
+    android:layout_width="wrap_content"
+    android:layout_height="@dimen/dp_70">
+    <ImageView
+        android:id="@+id/iv_search_menu"
+        android:padding="@dimen/dp_8"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:src="@drawable/menu_search"
+        android:scaleType="centerInside"
+        android:contentDescription="@string/search"
+        android:layout_marginEnd="@dimen/title_bar_imv_search__margin_end"
+        android:layout_toStartOf="@+id/iv_switch_menu"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toStartOf="@+id/iv_switch_menu"
+        app:layout_constraintTop_toTopOf="parent"/>
+    <ImageView
+        android:id="@+id/iv_switch_menu"
+        android:padding="@dimen/dp_8"
+        android:visibility="gone"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:src="@drawable/list_staggered_icon"
+        android:scaleType="centerInside"
+        android:contentDescription="@string/cvaa_switch"
+        android:layout_marginEnd="@dimen/title_bar_imv_search__margin_end"
+        android:layout_toStartOf="@+id/imv_setting"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toStartOf="@+id/imv_setting"
+        app:layout_constraintTop_toTopOf="parent"/>
+    <ImageView
+        android:id="@+id/imv_setting"
+        android:padding="@dimen/dp_8"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:src="@drawable/setting"
+        android:scaleType="centerInside"
+        android:contentDescription="@string/setting_title"
+        android:layout_marginEnd="@dimen/dp_24"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent"/>
+</androidx.constraintlayout.widget.ConstraintLayout>

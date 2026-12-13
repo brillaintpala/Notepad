@@ -1,0 +1,30 @@
+package com.zui.notes.main.common.share.scene;
+
+import android.app.Activity;
+import android.content.Intent;
+import android.net.Uri;
+import com.zui.notes.utils.Logger;
+
+/* JADX INFO: loaded from: classes2.dex */
+public class AllType implements Scene {
+    private static final String TAG = "AllType";
+    private final Activity mActivity;
+
+    public AllType(Activity activity) {
+        this.mActivity = activity;
+    }
+
+    @Override // com.zui.notes.main.common.share.scene.Scene
+    public void share(Uri uri, String str) {
+        shareOthers(uri, str);
+        Logger.i("share to more success");
+    }
+
+    private void shareOthers(Uri uri, String str) {
+        Intent intent = new Intent("android.intent.action.SEND");
+        intent.putExtra("android.intent.extra.STREAM", uri);
+        intent.addFlags(1);
+        intent.setType("image/*");
+        this.mActivity.startActivity(Intent.createChooser(intent, str));
+    }
+}

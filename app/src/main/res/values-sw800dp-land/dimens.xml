@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="floatview_drag_width">60dp</dimen>
+    <dimen name="floatview_icon_space">15dp</dimen>
+    <dimen name="floatview_icon_width">32dp</dimen>
+    <dimen name="floatview_line_space">22dp</dimen>
+    <dimen name="floatview_normal_height">60dp</dimen>
+    <dimen name="floatview_normal_width">605dp</dimen>
+    <dimen name="no_results_margin_top">156dp</dimen>
+    <dimen name="no_results_margin_top_move_up">96dp</dimen>
+</resources>

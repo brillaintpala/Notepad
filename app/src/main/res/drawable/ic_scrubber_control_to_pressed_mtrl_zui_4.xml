@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt"
+    android:height="37dp"
+    android:width="37dp"
+    android:viewportWidth="75"
+    android:viewportHeight="75">
+    <path
+        android:fillColor="@drawable/_ic_scrubber_control_to_pressed_mtrl_zui_4__0_res_0x7f080014"
+        android:pathData="M37.5,37.5m-36.53,0a36.53,36.53 0,1 1,73.06 0a36.53,36.53 0,1 1,-73.06 0"/>
+    <path
+        android:fillColor="@color/icon_thumb_color_zui"
+        android:pathData="M37.5,37.5m-31.84,0a31.84,31.84 0,1 1,63.68 0a31.84,31.84 0,1 1,-63.68 0"/>
+</vector>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt"
+    android:height="168dp"
+    android:width="168dp"
+    android:viewportWidth="168"
+    android:viewportHeight="168">
+    <path
+        android:fillColor="@drawable/_ic_ai_notes_pause__0_res_0x7f08000a"
+        android:pathData="M84,0L84,0c46.4,0 84,37.6 84,84l0,0c0,46.4 -37.6,84 -84,84l0,0c-46.4,0 -84,-37.6 -84,-84l0,0C0,37.6 37.6,0 84,0z"
+        android:fillType="evenOdd"/>
+    <path
+        android:fillColor="#ffffff"
+        android:pathData="M104,52c1.7,0 3,1.3 3,3v59c0,1.7 -1.3,3 -3,3s-3,-1.3 -3,-3V55C101,53.3 102.3,52 104,52zM64,52c1.7,0 3,1.3 3,3v59c0,1.7 -1.3,3 -3,3s-3,-1.3 -3,-3V55C61,53.3 62.3,52 64,52z"
+        android:fillType="evenOdd"/>
+</vector>

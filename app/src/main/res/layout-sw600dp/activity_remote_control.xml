@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:id="@+id/activity_main"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content">
+    <com.zui.notes.main.widget.WrapContentHeightViewPager
+        android:id="@+id/view_Pager"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"/>
+    <LinearLayout
+        android:layout_gravity="center"
+        android:orientation="vertical"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content">
+        <LinearLayout
+            android:gravity="center"
+            android:layout_gravity="center_horizontal"
+            android:layout_width="@dimen/dp_45"
+            android:layout_height="@dimen/dp_12"
+            android:layout_marginTop="@dimen/dp_15">
+            <com.zui.notes.main.ui.guide.adapter.CircleIndicator
+                android:layout_gravity="center"
+                android:id="@+id/indicator1"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                app:ci_mode="solo"
+                app:ci_normalColor="@color/circle_normal_color"
+                app:ci_orientation="horizontal"
+                app:ci_radius="@dimen/dp_3"
+                app:ci_selectedColor="#3678ff"/>
+        </LinearLayout>
+        <Button
+            android:textSize="@dimen/dp_18"
+            android:textColor="@color/button_text_color_closure"
+            android:gravity="center"
+            android:layout_gravity="center"
+            android:id="@+id/dialog_cancel"
+            android:background="@drawable/btn_turn_off"
+            android:layout_width="@dimen/dp_306"
+            android:layout_height="@dimen/dp_50"
+            android:layout_marginTop="@dimen/dp_22"
+            android:text="@string/turn_off"/>
+    </LinearLayout>
+</LinearLayout>
